@@ -1,0 +1,5 @@
+{
+  "name": "Trading On-The-Go",
+  "description": "Mobile hosting service to convert Expert Advisors (EA) into automated mobile bots using Gemini AI analysis.",
+  "requestFramePermissions": []
+}
